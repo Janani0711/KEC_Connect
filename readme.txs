@@ -1,1 +1,47 @@
 You can view it here: 👉 http://keccampusconnect.gt.tc/KEC_Connect/
+
+# Campus-Connect
+Bridging the Gap: A Mentorship &amp; Opportunity Platform for Kongu Engineering College.
+KEC Connect 🚀
+Bridging the Gap: A Mentorship & Opportunity Platform for Kongu Engineering College.
+
+Live Demo: [http://keccampusconnect.gt.tc/KEC_Connect/](http://keccampusconnect.gt.tc/KEC_Connect/)
+
+The Problem
+In modern engineering education, there is a significant "Information Gap" between students (Juniors), their immediate seniors, and the vast Alumni network.
+- Juniors often struggle with career direction and lack direct access to senior guidance.
+- Seniors have valuable academic experience but no centralized way to share it.
+- Alumni want to give back to their alma mater but find it difficult to reach the right students for job openings or mentorship.
+
+ 💡 The Solution
+KEC Connect is a dedicated ecosystem designed specifically for the KEC community. It provides a structured, professional environment for:
+1. Academic Mentorship:  A specialized Q&A forum where juniors post doubts and mentors (Seniors/Alumni) provide verified solutions.
+2. Career Acceleration: A direct pipeline for Alumni to post job openings, internships, and success stories exclusive to KEC students.
+3. Professional Networking: A secure, one-on-one chat system to build meaningful professional relationships beyond the classroom.
+
+
+
+🛠️ Key Features
+- Role-Based Access: Tailored dashboards for Juniors (Learners), Seniors (Mentors), and Alumni (Career Providers).
+- Q&A Forum: Categorized discussion threads for Placements, Higher Studies, and Coding.
+- Opportunity Hub: Real-time job and internship postings from the Alumni network.
+- Secure Messaging: Private real-time communication for personalized guidance.
+- Modern Responsive UI: Built with professional design tokens (KEC Navy Blue & Gold theme).
+
+  
+💻 Technology Stack
+- Frontend: HTML5, CSS3 (Vanilla), FontAwesome Icons.
+- Backend: PHP 7.4+ (Clean, modular architecture).
+- Database: MariaDB/MySQL (InnoDB Engine for data integrity).
+- Hosting: InfinityFree / Shared Hosting Ready.
+
+
+
+🏁 Quick Installation
+1. Clone this repository to your local `htdocs` folder.
+2. Import the `rebuild_db.sql` file into your MySQL database.
+3. Update `includes/db_connect.php` with your database credentials.
+4. Open your browser and navigate to `localhost/KEC_Connect`.
+
+---
+*Developed for the KEC Alumni Mentorship Initiative.*
